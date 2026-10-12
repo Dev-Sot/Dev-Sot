@@ -194,15 +194,31 @@ Prepara el examen teórico de conducción estudiando en tu idioma. Colombia (CAL
 
 </td>
 <td width="50%" valign="top">
-<a href="https://portafolio-ng-gamma.vercel.app/projects/zerolux"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/zerolux.webp" width="100%" alt="Zerolux" /></a>
+<a href="https://portafolio-ng-gamma.vercel.app/projects/mirador"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/mirador.webp" width="100%" alt="Mirador" /></a>
 
-#### Zerolux &nbsp;<img src="https://img.shields.io/badge/EN_DESARROLLO-0D0D0D?style=flat-square" alt="En desarrollo" />
+#### Mirador &nbsp;<img src="https://img.shields.io/badge/BETA_CERRADA-0D0D0D?style=flat-square&logo=googleplay&logoColor=white" alt="Beta cerrada" />
 
-Fondos AMOLED sobre negro puro: motor de arte generativo propio, imágenes de la NASA y obras de dominio público, renderizados a la resolución exacta de la pantalla.
+Fondos de pantalla curados: 480 fondos en 12 colecciones de obras maestras de dominio público, el cosmos y la Tierra, cada uno con su autor, licencia y fuente. Incluye un Studio que genera fondos abstractos en el teléfono.
 
-`Flutter` · `Kotlin` · `Riverpod` · `AdMob`
+`Flutter` · `Riverpod` · `Hive` · `Kotlin`
 
-[**Caso →**](https://portafolio-ng-gamma.vercel.app/projects/zerolux)
+[**Caso →**](https://portafolio-ng-gamma.vercel.app/projects/mirador)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://portafolio-ng-gamma.vercel.app/projects/feudavia"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/feudavia.webp" width="100%" alt="Feudavia" /></a>
+</td>
+<td width="50%" valign="top">
+
+#### Feudavia &nbsp;<img src="https://img.shields.io/badge/EN_DESARROLLO-0D0D0D?style=flat-square" alt="En desarrollo" />
+
+Juego narrativo de reinado y dinastía para Android: cada año alguien se presenta ante el trono y decides deslizando la carta. 328 decisiones, 22 historias encadenadas y un reparto interpretado por pinturas de dominio público del Museo de Arte de Cleveland.
+
+`Flutter` · `Riverpod` · `Firebase` · `AdMob`
+
+[**Caso →**](https://portafolio-ng-gamma.vercel.app/projects/feudavia)
 
 </td>
 </tr>
