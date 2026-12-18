@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="#web-applications"><strong>Web</strong></a> &nbsp;·&nbsp;
-  <a href="#mobile-applications"><strong>Mobile</strong></a> &nbsp;·&nbsp;
-  <a href="#tech-stack"><strong>Stack</strong></a> &nbsp;·&nbsp;
+  <a href="#canchazo"><strong>Web projects</strong></a> &nbsp;·&nbsp;
+  <a href="#sorbo"><strong>Mobile projects</strong></a> &nbsp;·&nbsp;
+  <a href="#current-focus"><strong>Current focus</strong></a> &nbsp;·&nbsp;
   <a href="https://portafolio-ng-gamma.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="mailto:sotelo.dev1@gmail.com"><strong>Contact</strong></a>
 </p>
@@ -26,8 +26,6 @@
 I'm an independent developer based in Colombia. I combine full-stack engineering with editorial design, building software from the interface to the data layer. I also develop Android applications through my independent studio, **Extracurricular**.
 
 **What I build:** web applications · mobile applications · digital products · interactive experiences.
-
-<a id="web-applications" name="web-applications"></a>
 
 <h2><img src="./assets/editorial/web-applications.png" width="100%" alt="WEB APPLICATIONS" /></h2>
 
@@ -64,8 +62,6 @@ A full-stack hotel reservation platform with a guest-facing room catalogue, real
 A bilingual fine-dining web experience for a fictional restaurant, with a custom design system, editorial motion, client-side navigation and a simulated reservation flow.
 
 `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Framer Motion`
-
-<a id="mobile-applications" name="mobile-applications"></a>
 
 <h2><img src="./assets/editorial/mobile-applications.png" width="100%" alt="MOBILE APPLICATIONS" /></h2>
 
@@ -110,8 +106,6 @@ Bilingual driving theory preparation for Colombia and selected US states, with r
 Curated wallpapers featuring public-domain art, space and landscapes with source attribution, plus an on-device studio for generating abstract wallpapers.
 
 `Flutter` · `Dart` · `Riverpod` · `Hive` · `Kotlin`
-
-<a id="tech-stack" name="tech-stack"></a>
 
 <h2><img src="./assets/editorial/tech-stack.png" width="100%" alt="TECH STACK" /></h2>
 
