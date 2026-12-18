@@ -59,47 +59,38 @@ A bilingual fine-dining web experience for a fictional restaurant, with a custom
 
 <img src="./assets/editorial/v3/mobile-rule.png" width="100%" alt="" />
 
-Independent Android products designed and developed through my studio, **Extracurricular**.
-
-### SORBO
-
-**Closed beta on Google Play** &nbsp;|&nbsp; [Case study & screenshots ↗](https://portafolio-ng-gamma.vercel.app/projects/sorbo) &nbsp;·&nbsp; Private source
-
-Spanish-language microlearning built around a personalized feed of 60-second ideas, saved collections, quizzes and spaced repetition.
-
-`Kotlin` · `Jetpack Compose` · `Firebase` · `Google Play Billing`
-
-<p align="center">
-  <a href="https://portafolio-ng-gamma.vercel.app/projects/sorbo"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/sorbo.webp" width="540" alt="SORBO — official application visual" /></a>
-</p>
-
----
+Independent Android products designed and developed through my studio, **Extracurricular**. All three are in closed beta on Google Play, with private source repositories.
 
 ### PASAVIA
 
-**Closed beta on Google Play** &nbsp;|&nbsp; [Case study & screenshots ↗](https://portafolio-ng-gamma.vercel.app/projects/pasavia) &nbsp;·&nbsp; Private source
+**Featured mobile project** &nbsp;·&nbsp; [Case study & screenshots ↗](https://portafolio-ng-gamma.vercel.app/projects/pasavia)
+
+<p align="center">
+  <a href="https://portafolio-ng-gamma.vercel.app/projects/pasavia"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/pasavia.webp" width="680" alt="PASAVIA — official application visual" /></a>
+</p>
 
 Bilingual driving theory preparation for Colombia and selected US states, with region-specific practice exams, spaced repetition and optional progress synchronization.
 
 `Flutter` · `Dart` · `Riverpod` · `Drift` · `Firebase`
 
-<p align="center">
-  <a href="https://portafolio-ng-gamma.vercel.app/projects/pasavia"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/pasavia.webp" width="540" alt="PASAVIA — official application visual" /></a>
-</p>
-
----
-
-### MIRADOR
-
-**Closed beta on Google Play** &nbsp;|&nbsp; [Case study & screenshots ↗](https://portafolio-ng-gamma.vercel.app/projects/mirador) &nbsp;·&nbsp; Private source
-
-Curated wallpapers featuring public-domain art, space and landscapes with source attribution, plus an on-device studio for generating abstract wallpapers.
-
-`Flutter` · `Dart` · `Riverpod` · `Hive` · `Kotlin`
-
-<p align="center">
-  <a href="https://portafolio-ng-gamma.vercel.app/projects/mirador"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/mirador.webp" width="540" alt="MIRADOR — official application visual" /></a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>SORBO</h3>
+      <a href="https://portafolio-ng-gamma.vercel.app/projects/sorbo"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/sorbo.webp" width="100%" alt="SORBO — official application visual" /></a>
+      <p>Spanish-language microlearning built around a personalized feed of 60-second ideas, saved collections, quizzes and spaced repetition.</p>
+      <p><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Firebase</code> · <code>Google Play Billing</code></p>
+      <p><a href="https://portafolio-ng-gamma.vercel.app/projects/sorbo"><strong>Case study &amp; screenshots ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>MIRADOR</h3>
+      <a href="https://portafolio-ng-gamma.vercel.app/projects/mirador"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/mirador.webp" width="100%" alt="MIRADOR — official application visual" /></a>
+      <p>Curated wallpapers featuring public-domain art, space and landscapes with source attribution, plus an on-device studio for generating abstract wallpapers.</p>
+      <p><code>Flutter</code> · <code>Dart</code> · <code>Riverpod</code> · <code>Hive</code> · <code>Kotlin</code></p>
+      <p><a href="https://portafolio-ng-gamma.vercel.app/projects/mirador"><strong>Case study &amp; screenshots ↗</strong></a></p>
+    </td>
+  </tr>
+</table>
 
 ## TECH STACK
 
