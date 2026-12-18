@@ -27,7 +27,7 @@ I'm an independent developer based in Colombia. I combine full-stack engineering
 
 **What I build:** web applications · mobile applications · digital products · interactive experiences.
 
-<a name="web-applications"></a>
+<a id="web-applications" name="web-applications"></a>
 
 <h2><img src="./assets/editorial/web-applications.png" width="100%" alt="WEB APPLICATIONS" /></h2>
 
@@ -65,7 +65,7 @@ A bilingual fine-dining web experience for a fictional restaurant, with a custom
 
 `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Framer Motion`
 
-<a name="mobile-applications"></a>
+<a id="mobile-applications" name="mobile-applications"></a>
 
 <h2><img src="./assets/editorial/mobile-applications.png" width="100%" alt="MOBILE APPLICATIONS" /></h2>
 
@@ -111,7 +111,7 @@ Curated wallpapers featuring public-domain art, space and landscapes with source
 
 `Flutter` · `Dart` · `Riverpod` · `Hive` · `Kotlin`
 
-<a name="tech-stack"></a>
+<a id="tech-stack" name="tech-stack"></a>
 
 <h2><img src="./assets/editorial/tech-stack.png" width="100%" alt="TECH STACK" /></h2>
 
