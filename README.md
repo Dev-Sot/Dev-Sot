@@ -77,17 +77,17 @@ Bilingual driving theory preparation for Colombia and selected US states, with r
   <tr>
     <td width="50%" valign="top">
       <h3>SORBO</h3>
+      <p><a href="https://portafolio-ng-gamma.vercel.app/projects/sorbo"><strong>Case study &amp; screenshots ↗</strong></a></p>
       <a href="https://portafolio-ng-gamma.vercel.app/projects/sorbo"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/sorbo.webp" width="100%" alt="SORBO — official application visual" /></a>
       <p>Spanish-language microlearning built around a personalized feed of 60-second ideas, saved collections, quizzes and spaced repetition.</p>
       <p><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Firebase</code> · <code>Google Play Billing</code></p>
-      <p><a href="https://portafolio-ng-gamma.vercel.app/projects/sorbo"><strong>Case study &amp; screenshots ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>MIRADOR</h3>
+      <p><a href="https://portafolio-ng-gamma.vercel.app/projects/mirador"><strong>Case study &amp; screenshots ↗</strong></a></p>
       <a href="https://portafolio-ng-gamma.vercel.app/projects/mirador"><img src="https://portafolio-ng-gamma.vercel.app/images/projects/mirador.webp" width="100%" alt="MIRADOR — official application visual" /></a>
       <p>Curated wallpapers featuring public-domain art, space and landscapes with source attribution, plus an on-device studio for generating abstract wallpapers.</p>
       <p><code>Flutter</code> · <code>Dart</code> · <code>Riverpod</code> · <code>Hive</code> · <code>Kotlin</code></p>
-      <p><a href="https://portafolio-ng-gamma.vercel.app/projects/mirador"><strong>Case study &amp; screenshots ↗</strong></a></p>
     </td>
   </tr>
 </table>
