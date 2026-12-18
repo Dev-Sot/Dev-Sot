@@ -12,9 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="#canchazo"><strong>Web projects</strong></a> &nbsp;·&nbsp;
-  <a href="#sorbo"><strong>Mobile projects</strong></a> &nbsp;·&nbsp;
-  <a href="#current-focus"><strong>Current focus</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Dev-Sot?tab=repositories"><strong>Repositories</strong></a> &nbsp;·&nbsp;
   <a href="https://portafolio-ng-gamma.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="mailto:sotelo.dev1@gmail.com"><strong>Contact</strong></a>
 </p>
