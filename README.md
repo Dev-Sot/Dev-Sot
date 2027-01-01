@@ -1,4 +1,4 @@
-<img src="./assets/profile/andes.jpg" width="100%" alt="A radio telescope under a ringed orange planet" />
+<img src="./assets/profile/night.jpg" width="100%" alt="An astronaut coding above a neon skyline at night" />
 
 # Dev-Sot
 
