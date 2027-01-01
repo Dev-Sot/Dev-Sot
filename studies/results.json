@@ -1,0 +1,131 @@
+{
+  "routes": [
+    {
+      "land": "pass",
+      "astarCost": 91,
+      "dijkstraCost": 91,
+      "astarVisited": 764,
+      "dijkstraVisited": 1343
+    },
+    {
+      "land": "ridge",
+      "astarCost": 95,
+      "dijkstraCost": 95,
+      "astarVisited": 934,
+      "dijkstraVisited": 1554
+    },
+    {
+      "land": "plain",
+      "astarCost": 45,
+      "dijkstraCost": 45,
+      "astarVisited": 46,
+      "dijkstraVisited": 1443
+    }
+  ],
+  "paging": [
+    {
+      "policy": "FIFO",
+      "trace": "123412512345",
+      "three": 9,
+      "four": 10
+    },
+    {
+      "policy": "LRU",
+      "trace": "123412512345",
+      "three": 10,
+      "four": 8
+    }
+  ],
+  "scheduling": [
+    {
+      "policy": "FCFS",
+      "jobs": [
+        12,
+        2,
+        5,
+        1
+      ],
+      "quantum": 2,
+      "overhead": 0,
+      "response": 11.25,
+      "turnaround": 16.25,
+      "time": 20,
+      "switches": 3
+    },
+    {
+      "policy": "SJF",
+      "jobs": [
+        12,
+        2,
+        5,
+        1
+      ],
+      "quantum": 2,
+      "overhead": 0,
+      "response": 3,
+      "turnaround": 8,
+      "time": 20,
+      "switches": 3
+    },
+    {
+      "policy": "RR",
+      "jobs": [
+        12,
+        2,
+        5,
+        1
+      ],
+      "quantum": 2,
+      "overhead": 0,
+      "response": 3,
+      "turnaround": 11.25,
+      "time": 20,
+      "switches": 8
+    },
+    {
+      "policy": "FCFS",
+      "jobs": [
+        12,
+        2,
+        5,
+        1
+      ],
+      "quantum": 2,
+      "overhead": 1,
+      "response": 12.75,
+      "turnaround": 17.75,
+      "time": 23,
+      "switches": 3
+    },
+    {
+      "policy": "SJF",
+      "jobs": [
+        12,
+        2,
+        5,
+        1
+      ],
+      "quantum": 2,
+      "overhead": 1,
+      "response": 4.5,
+      "turnaround": 9.5,
+      "time": 23,
+      "switches": 3
+    },
+    {
+      "policy": "RR",
+      "jobs": [
+        12,
+        2,
+        5,
+        1
+      ],
+      "quantum": 2,
+      "overhead": 1,
+      "response": 4.5,
+      "turnaround": 16,
+      "time": 28,
+      "switches": 8
+    }
+  ]
+}
