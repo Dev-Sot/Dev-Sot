@@ -1,32 +1,46 @@
+<a href="https://portafolio-ng-gamma.vercel.app/"><img src="./assets/desk/studio.svg" width="100%" alt="Dev-Sot’s pixel art desk at night. The terminal cycles through results from my experiments." /></a>
+
 # Dev-Sot
 
-I’m interested in algorithms and operating systems. I use small programs to see how a single change affects a result.
+I’m a systems engineering student building Android apps in **Flutter** and **Kotlin**. I like working on the parts you only notice when something goes wrong, like keeping your place in a lesson when the connection drops.
 
-[Portfolio](https://portafolio-ng-gamma.vercel.app/) · [Experiment notes](./studies/README.md) · [Source and tests](https://github.com/Dev-Sot/Dev-Sot/tree/main/studies)
+[Portfolio ↗](https://portafolio-ng-gamma.vercel.app/) · [Skills](#skills) · [Interactive experiments](#interactive-experiments)
 
-## How much of a map does A* need to visit?
+## Android apps
 
-[![Weighted terrain, Dijkstra with 1,343 settled cells and A* with 764. Both routes cost 91.](./studies/routes.svg)](https://portafolio-ng-gamma.vercel.app/projects/routing)
+<a href="https://portafolio-ng-gamma.vercel.app/projects/pasavia"><img src="./assets/desk/pasavia.jpg" width="100%" alt="Pasavia · Study road rules in one language and practice in another. Flutter, Drift and Firebase." /></a>
+<a href="https://portafolio-ng-gamma.vercel.app/projects/sorbo"><img src="./assets/desk/sorbo.jpg" width="49%" alt="Sorbo · One-minute lessons and spaced review. Kotlin and Jetpack Compose." /></a>
+<a href="https://portafolio-ng-gamma.vercel.app/projects/mirador"><img src="./assets/desk/mirador.jpg" width="49%" alt="Mirador · Art and on-device wallpaper generation. Flutter and Hive." /></a>
+<a href="https://portafolio-ng-gamma.vercel.app/projects/bloom"><img src="./assets/desk/bloom.jpg" width="49%" alt="Bloom · A local journal and habit tracker. Flutter and SQLite." /></a>
+<a href="https://portafolio-ng-gamma.vercel.app/projects/feudavia"><img src="./assets/desk/feudavia.jpg" width="49%" alt="Feudavia · A narrative dynasty game in development. Flutter and Dart." /></a>
 
-The route in red skirts the hills because it costs more to enter a cell at a higher elevation. Both searches find a route costing 91. A* settles 579 fewer cells on this map. Move the destination to see how the gap changes.
+### When two backups disagree
 
-[Try the map](https://portafolio-ng-gamma.vercel.app/projects/routing) · [Search algorithm](./studies/routing.ts) · [Figure generator](./studies/figure.mjs)
+A phone and a tablet both start with 10 practice answers. You do 2 more on the phone and 3 on the tablet. Now the backups say 12 and 13. Adding them gives 25. Keeping the larger count gives 13. The right answer is 15.
 
-## Two more experiments · 2027
+[How I model this problem in Pasavia](./notes/pasavia/README.md) · [Five runnable tests](./notes/pasavia/progress.test.mjs)
 
-**[Can an extra cache slot cause more misses?](https://portafolio-ng-gamma.vercel.app/projects/cache)**  
-A search finds twelve requests that make a four-frame FIFO cache miss ten times and a three-frame cache miss nine. Replay all twelve under LRU and the larger cache wins, with eight misses against ten. [Code](./studies/cache.ts)
+## Skills
 
-**[Who waits when a CPU switches jobs?](https://portafolio-ng-gamma.vercel.app/projects/scheduling)**  
-For these four jobs, shortest job first and round robin with a two-tick time slice both average three ticks to first response. Their average completion times differ by 3.25 ticks, even with free switches. [Code](./studies/scheduling.ts)
+| Area | Tools I’ve used |
+| --- | --- |
+| Mobile | Dart, Flutter, Riverpod, Kotlin, Jetpack Compose, Android platform channels |
+| Data & sync | SQL, SQLite, Drift, Hive, PostgreSQL, Supabase, Firebase Auth, Cloud Firestore |
+| Web & APIs | TypeScript, JavaScript, React, Next.js, HTML, CSS, Python, Flask |
+| Testing & tooling | Git, Docker, Playwright, pytest, Node.js test runner |
 
-## Reproduce the results
+**Coursework** includes data structures, algorithms, software architecture, database design, networking, cloud infrastructure, information security, statistics and operations research. [More coursework ↗](https://portafolio-ng-gamma.vercel.app/#studies)
 
-From the repository root with Node.js 24 installed, run
+**In progress** · CS50x — Introduction to Computer Science
 
-```sh
-node studies/run.mjs
-node --test studies/studies.test.mjs
-```
+## Interactive experiments
 
-[Recorded results](./studies/results.json) · [Tests](./studies/studies.test.mjs) · [Methods and attribution](https://portafolio-ng-gamma.vercel.app/methods)
+Each experiment lets you change an input in the browser and check the result against the TypeScript implementation.
+
+| Try it | What to watch for | Source |
+| --- | --- | --- |
+| [Graph search](https://portafolio-ng-gamma.vercel.app/projects/routing) | Move the destination. A* and Dijkstra find the same cost while visiting different cells. | [routing.ts](./studies/routing.ts) |
+| [Memory management](https://portafolio-ng-gamma.vercel.app/projects/cache) | Replay twelve requests. Under FIFO, a fourth frame adds a miss. | [cache.ts](./studies/cache.ts) |
+| [CPU scheduling](https://portafolio-ng-gamma.vercel.app/projects/scheduling) | Shorten the time slice and see how much time goes to switching jobs. | [scheduling.ts](./studies/scheduling.ts) |
+
+[Run the experiments](./studies/README.md) · [13 tests](./studies/studies.test.mjs) · [Recorded results](./studies/results.json) · [Methods & attribution](https://portafolio-ng-gamma.vercel.app/methods)
