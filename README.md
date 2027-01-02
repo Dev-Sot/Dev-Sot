@@ -8,21 +8,21 @@ I study **Systems Engineering** and build websites, web applications and mobile 
 
 ## Web development
 
-I use React and Next.js to build interfaces, Flask for APIs and PostgreSQL for relational data. My [portfolio](https://portafolio-ng-gamma.vercel.app/) brings three TypeScript experiments into the browser. You can change the inputs and run the same code locally.
+I use React and Next.js to build interfaces, Flask for APIs and PostgreSQL for relational data. In [Pathfinder](https://pathfinder-dev-sot.vercel.app/), I use TypeScript to explore how search algorithms choose a route across weighted terrain. My [portfolio](https://portafolio-ng-gamma.vercel.app/) also includes interactive experiments with caching and CPU scheduling.
 
 ### Interactive experiments
 
-<a href="https://portafolio-ng-gamma.vercel.app/projects/routing"><img src="./assets/experiments/routing.svg" width="32%" alt="Graph search · A* settles 764 cells on the default terrain." /></a>
+<a href="https://pathfinder-dev-sot.vercel.app/"><img src="./assets/experiments/routing.svg" width="32%" alt="Pathfinder · A* settles 764 cells on the Classic pass map." /></a>
 <a href="https://portafolio-ng-gamma.vercel.app/projects/cache"><img src="./assets/experiments/cache.svg" width="32%" alt="Cache replay · FIFO has nine misses with three frames and ten with four." /></a>
 <a href="https://portafolio-ng-gamma.vercel.app/projects/scheduling"><img src="./assets/experiments/scheduling.svg" width="32%" alt="CPU scheduling · Three schedules with a one-tick switching cost." /></a>
 
 | Try it | What to watch for | Source |
 | --- | --- | --- |
-| [Graph search](https://portafolio-ng-gamma.vercel.app/projects/routing) | Move the destination and compare how many cells A* and Dijkstra visit to find the same minimum cost. | [routing.ts](./studies/routing.ts) |
+| [Pathfinder](https://pathfinder-dev-sot.vercel.app/) | Draw a map and compare five searches in 2D or 3D. On Glacier valley, why do eight extra moves save 262 units of cost? | [Repository](https://github.com/Dev-Sot/Pathfinder) |
 | [Cache replay](https://portafolio-ng-gamma.vercel.app/projects/cache) | Step through twelve requests to see why adding a fourth frame can cause an extra miss. | [cache.ts](./studies/cache.ts) |
 | [CPU scheduling](https://portafolio-ng-gamma.vercel.app/projects/scheduling) | Raise the cost of switching jobs by one tick. Which schedule takes the biggest hit? | [scheduling.ts](./studies/scheduling.ts) |
 
-[Run locally](./studies/README.md) · [13 tests](./studies/studies.test.mjs) · [Recorded results](./studies/results.json) · [Methods & attribution](https://portafolio-ng-gamma.vercel.app/methods)
+[Original notebook](./studies/README.md) · [13 tests](./studies/studies.test.mjs) · [Recorded results](./studies/results.json) · [Methods & attribution](https://portafolio-ng-gamma.vercel.app/methods)
 
 ## Android apps
 
